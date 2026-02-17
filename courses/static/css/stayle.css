@@ -1,0 +1,17 @@
+<div class="course-card">
+    <h1>🍎 {{ course.name|default:course_name }}</h1>
+
+    <p>{{ course.description|default:"Описание скоро будет добавлено." }}</p>
+
+    <ul>
+        <li>Профессиональное обучение</li>
+        <li>Практика на реальных проектах</li>
+        {% if course.start_date %}
+            <li>Дата старта: {{ course.start_date }}</li>
+        {% endif %}
+    </ul>
+
+    <p>💼 Локация: {{ course.address|default:"Турусбекова 109/5" }}</p>
+
+    <a href="/">⬅ Назад</a>
+</div>

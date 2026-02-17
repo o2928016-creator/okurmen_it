@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+    <style>
+        body { background: #020b1a; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: rgba(255,255,255,0.05); padding: 35px; border-radius: 30px; border: 1px solid #00f2ff; width: 320px; text-align: center; }
+        input { width: 100%; padding: 12px; margin: 8px 0; background: #000; border: 1px solid #333; color: white; border-radius: 10px; box-sizing: border-box; }
+        .btn { width: 100%; padding: 14px; background: #00f2ff; border: none; border-radius: 10px; font-weight: bold; cursor: pointer; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2 style="color: #00f2ff; margin-top:0;">Вход в IT</h2>
+        <form action="/api/register/" method="post">
+            <input type="text" name="username" placeholder="Логин" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Пароль" required>
+            <button type="submit" class="btn">ЗАРЕГИСТРИРОВАТЬСЯ</button>
+        </form>
+        <a href="/" style="color: #666; text-decoration: none; display: block; margin-top: 15px; font-size: 0.8rem;">← Назад</a>
+    </div>
+</body>
+</html>
